@@ -6,6 +6,15 @@ An interactive geological reference for major and refractory elements, with fusi
 
 Open [`index.html`](index.html) in a modern browser. The project is a self-contained HTML page with no build step or external JavaScript dependencies.
 
+## 🚀 Launch Application
+
+[▶️ RUN ]
+
+ https://mohamedmahmoudelsayed.github.io/03-major-refractory-periodic-table/
+
+Open the interactive application directly in your browser.
+
+
 ## GitHub Pages
 
 To host the page, open **Settings > Pages**, choose **Deploy from a branch**, select the default branch and `/ (root)`, then save.
